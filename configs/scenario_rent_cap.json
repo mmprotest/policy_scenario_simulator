@@ -1,0 +1,11 @@
+{
+  "id": "rent-stress",
+  "title": "Rental Stress & Policy Levers",
+  "description": "Explores rent caps and related levers in Victoria.",
+  "start_time": "2024-01-01T00:00:00Z",
+  "ticks": 30,
+  "geos": ["SA2-001", "SA2-002"],
+  "levers": {"rent_cap_pct": [0.02, 0.05], "subsidy_per_week": [0, 50]},
+  "constraints": {"inspection_rate": 0.5},
+  "seed": 123
+}

@@ -1,0 +1,38 @@
+{
+  "models": {
+    "policy_llm": {
+      "provider": "openai",
+      "model_env": "POLICY_LLM_MODEL",
+      "api_key_env": "OPENAI_API_KEY",
+      "base_url_env": "OPENAI_BASE_URL"
+    },
+    "tool_llm": {
+      "provider": "openai",
+      "model_env": "TOOL_LLM_MODEL",
+      "api_key_env": "OPENAI_API_KEY",
+      "base_url_env": "OPENAI_BASE_URL"
+    },
+    "embedding_model": {
+      "provider": "openai",
+      "model_env": "EMBEDDING_MODEL",
+      "api_key_env": "OPENAI_API_KEY",
+      "base_url_env": "OPENAI_BASE_URL"
+    }
+  },
+  "runtime": {
+    "batch_size": 32,
+    "max_concurrency": 4,
+    "time_limit_sec": 3600,
+    "seed": 123
+  },
+  "storage": {
+    "warehouse_uri": "s3://placeholder",
+    "vector_store_uri": "s3://placeholder",
+    "blob_uri": "s3://placeholder"
+  },
+  "observability": {
+    "log_level": "INFO",
+    "trace_sampling": 0.1,
+    "redact_pii": true
+  }
+}

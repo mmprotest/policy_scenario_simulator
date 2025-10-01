@@ -1,0 +1,27 @@
+{
+  "agents": [
+    {
+      "id": "agent-0",
+      "household_id": "hh-0",
+      "role": "tenant",
+      "traits": {"risk_aversion": 0.4},
+      "skills": {"negotiation": 0.6},
+      "budgets": {"monthly": 1800},
+      "compliance": 0.7,
+      "preferences": {
+        "risk_tolerance": 0.5,
+        "time_aversion": 0.5,
+        "social_influence_weight": 0.5
+      }
+    }
+  ],
+  "households": [
+    {
+      "id": "hh-0",
+      "size": 2,
+      "income": 65000,
+      "tenure": "rent",
+      "location": "SA2-001"
+    }
+  ]
+}

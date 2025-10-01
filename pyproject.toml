@@ -1,0 +1,33 @@
+[project]
+name = "policy-scenario-simulator"
+version = "0.1.0"
+description = "Modular platform for simulating policy scenarios with LLM-driven agents"
+authors = [{name = "OpenAI", email = "support@openai.com"}]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.109",
+    "pydantic>=2.5",
+    "typer>=0.9",
+    "streamlit>=1.29",
+    "pandas>=2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+]
+
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
