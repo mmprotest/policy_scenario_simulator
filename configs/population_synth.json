@@ -1,0 +1,8 @@
+{
+  "distributions": {
+    "tenure": {"rent": 0.7, "own": 0.3},
+    "income": {"low": 0.4, "mid": 0.4, "high": 0.2}
+  },
+  "roles": {"tenant": 0.65, "landlord": 0.25, "agent": 0.1},
+  "geo_mix": {"SA2-001": 0.6, "SA2-002": 0.4}
+}
